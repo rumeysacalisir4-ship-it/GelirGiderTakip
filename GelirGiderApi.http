@@ -1,0 +1,6 @@
+@GelirGiderApi_HostAddress = http://localhost:5136
+
+GET {{GelirGiderApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
